@@ -1,39 +1,41 @@
 {
   "meta": {
-    "generated_at": "2026-12-04 21:17",
-    "week_start": "2026-12-04",
-    "week_end": "2026-12-10",
+    "generated_at": "2026-12-05 03:29",
+    "week_start": "2026-12-11",
+    "week_end": "2026-12-17",
     "instrument": "NQ / ES Futures"
   },
-  "confluence": "LEAN BEAR",
+  "confluence": "STRONG BEAR",
   "macro_regime": {
-    "name": "LEAN RISK-OFF",
-    "score": -2,
+    "name": "RISK-OFF",
+    "score": -4,
     "max_score": 11,
     "bullish_inputs": [
-      "net_liq_4w",
-      "us10y_wow",
-      "us10y_4w"
-    ],
-    "bearish_inputs": [
       "vix_wow",
       "vix_4w",
-      "dxy_4w",
-      "yield_curve_4w",
       "vix_ratio_wow"
     ],
+    "bearish_inputs": [
+      "net_liq_wow",
+      "dxy_wow",
+      "dxy_4w",
+      "us10y_wow",
+      "us10y_4w",
+      "yield_curve_wow",
+      "yield_curve_4w"
+    ],
     "factor_scores": {
-      "net_liq_wow": 0,
-      "net_liq_4w": 1,
-      "vix_wow": -1,
-      "vix_4w": -1,
-      "dxy_wow": 0,
+      "net_liq_wow": -1,
+      "net_liq_4w": 0,
+      "vix_wow": 1,
+      "vix_4w": 1,
+      "dxy_wow": -1,
       "dxy_4w": -1,
-      "us10y_wow": 1,
-      "us10y_4w": 1,
-      "yield_curve_wow": 0,
+      "us10y_wow": -1,
+      "us10y_4w": -1,
+      "yield_curve_wow": -1,
       "yield_curve_4w": -1,
-      "vix_ratio_wow": -1
+      "vix_ratio_wow": 1
     }
   },
   "price_model": {
@@ -41,8 +43,8 @@
     "probability": 0.51
   },
   "vol_forecast": {
-    "weekly_vol_pct": 1.8,
-    "percentile": 28,
+    "weekly_vol_pct": 1.5,
+    "percentile": 22,
     "label": "LOW VOL"
   },
   "cot": {
@@ -55,27 +57,27 @@
     "cot_extreme": true,
     "cot_extreme_label": "FUMES_LONG"
   },
-  "fed_stance": "NEUTRAL",
+  "fed_stance": "HAWKISH",
   "trend_phase": "EXHAUSTION",
-  "macro_cluster": false,
-  "macro_cluster_dir": null,
+  "macro_cluster": true,
+  "macro_cluster_dir": "BEAR",
   "vix_term_structure": {
-    "vix_ratio": 0.945,
+    "vix_ratio": 0.961,
     "structure": "CONTANGO",
     "mood": "calm",
-    "vvix": 94.8,
-    "ratio_wow": 0.0,
-    "direction": "falling",
-    "bias": "bullish"
+    "vvix": 101.4,
+    "ratio_wow": 0.016,
+    "direction": "rising",
+    "bias": "bearish"
   },
   "key_levels": {
-    "4w_high": 29180.0,
-    "pw_high": 27137.0,
-    "pw_close": 26100.25,
-    "pw_mid": 26056.75,
-    "pw_low": 24976.5,
+    "4w_high": 28697.0,
+    "pw_high": 27792.75,
+    "pw_close": 27656.5,
+    "pw_mid": 26895.12,
+    "pw_low": 25997.5,
     "4w_low": 24976.5,
-    "atr_5d": 606.5,
-    "atr_20d": 1027.3
+    "atr_5d": 918.0,
+    "atr_20d": 968.27
   }
 }
