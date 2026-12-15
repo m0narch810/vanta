@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12 11:46",
+    "generated_at": "2026-12-15 10:26",
     "week_start": "2026-12-18",
     "week_end": "2026-12-24",
     "instrument": "NQ / ES Futures"
@@ -61,11 +61,11 @@
   "macro_cluster": false,
   "macro_cluster_dir": null,
   "vix_term_structure": {
-    "vix_ratio": 0.96,
+    "vix_ratio": 0.971,
     "structure": "CONTANGO",
     "mood": "calm",
-    "vvix": 106.2,
-    "ratio_wow": -0.011,
+    "vvix": 105.7,
+    "ratio_wow": -0.0,
     "direction": "falling",
     "bias": "bullish"
   },
@@ -76,7 +76,7 @@
     "pw_mid": 26809.25,
     "pw_low": 25881.5,
     "4w_low": 24976.5,
-    "atr_5d": 882.5,
-    "atr_20d": 939.54
+    "atr_5d": 846.0,
+    "atr_20d": 934.39
   }
 }
