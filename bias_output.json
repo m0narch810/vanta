@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16 21:28",
+    "generated_at": "2026-12-17 18:09",
     "week_start": "2026-12-18",
     "week_end": "2026-12-24",
     "instrument": "NQ / ES Futures"
@@ -39,7 +39,7 @@
   },
   "price_model": {
     "direction": "BULLISH",
-    "probability": 0.51
+    "probability": 0.53
   },
   "vol_forecast": {
     "weekly_vol_pct": 1.6,
@@ -61,11 +61,11 @@
   "macro_cluster": false,
   "macro_cluster_dir": null,
   "vix_term_structure": {
-    "vix_ratio": 0.975,
+    "vix_ratio": 0.974,
     "structure": "CONTANGO",
     "mood": "calm",
-    "vvix": 105.7,
-    "ratio_wow": 0.004,
+    "vvix": 104.3,
+    "ratio_wow": 0.003,
     "direction": "rising",
     "bias": "bearish"
   },
@@ -76,7 +76,7 @@
     "pw_mid": 26809.25,
     "pw_low": 25881.5,
     "4w_low": 24976.5,
-    "atr_5d": 754.17,
-    "atr_20d": 910.69
+    "atr_5d": 771.69,
+    "atr_20d": 909.92
   }
 }
