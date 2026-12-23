@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22 19:45",
+    "generated_at": "2026-12-23 19:24",
     "week_start": "2026-12-25",
     "week_end": "2026-12-31",
     "instrument": "NQ / ES Futures"
@@ -75,7 +75,7 @@
     "pw_mid": 26493.25,
     "pw_low": 25550.0,
     "4w_low": 24976.5,
-    "atr_5d": 632.29,
-    "atr_20d": 847.75
+    "atr_5d": 654.94,
+    "atr_20d": 782.24
   }
 }
