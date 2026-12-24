@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23 19:24",
+    "generated_at": "2026-12-24 19:19",
     "week_start": "2026-12-25",
     "week_end": "2026-12-31",
     "instrument": "NQ / ES Futures"
@@ -46,12 +46,12 @@
     "label": "LOW VOL"
   },
   "cot": {
-    "as_of": "2026-12-16",
-    "nq_lev_pctile": 0.9744,
-    "nq_lev_wow": 0.0297,
-    "es_asset_mgr_net_pct": 0.3364,
+    "as_of": "2026-12-21",
+    "nq_lev_pctile": 0.8205,
+    "nq_lev_wow": -0.0637,
+    "es_asset_mgr_net_pct": 0.4802,
     "lev_label": "EXTREME LONG",
-    "positioning_interpretation": "EXTREME LONG \u2014 adding longs, reversal risk elevated",
+    "positioning_interpretation": "EXTREME LONG \u2014 reducing, potential unwind underway",
     "cot_extreme": true,
     "cot_extreme_label": "FUMES_LONG"
   },
@@ -60,11 +60,11 @@
   "macro_cluster": false,
   "macro_cluster_dir": null,
   "vix_term_structure": {
-    "vix_ratio": 0.856,
+    "vix_ratio": 0.848,
     "structure": "CONTANGO",
     "mood": "calm",
-    "vvix": 87.5,
-    "ratio_wow": -0.109,
+    "vvix": 86.0,
+    "ratio_wow": -0.117,
     "direction": "falling",
     "bias": "bullish"
   },
@@ -75,7 +75,7 @@
     "pw_mid": 26493.25,
     "pw_low": 25550.0,
     "4w_low": 24976.5,
-    "atr_5d": 654.94,
-    "atr_20d": 782.24
+    "atr_5d": 646.21,
+    "atr_20d": 761.34
   }
 }
