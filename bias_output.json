@@ -1,48 +1,48 @@
 {
   "meta": {
-    "generated_at": "2026-12-28 23:07",
-    "week_start": "2026-12-25",
-    "week_end": "2026-12-31",
+    "generated_at": "2026-12-29 20:33",
+    "week_start": "2027-01-01",
+    "week_end": "2027-01-07",
     "instrument": "NQ / ES Futures"
   },
-  "confluence": "MIXED",
+  "confluence": "LEAN BEAR",
   "macro_regime": {
-    "name": "TRANSITION",
-    "score": 0,
+    "name": "LEAN RISK-OFF",
+    "score": -2,
     "max_score": 11,
     "bullish_inputs": [
-      "net_liq_4w",
+      "vix_wow",
       "vix_4w",
-      "us10y_wow",
-      "us10y_4w"
+      "vix_ratio_wow"
     ],
     "bearish_inputs": [
-      "vix_wow",
-      "dxy_wow",
+      "net_liq_wow",
       "dxy_4w",
+      "us10y_wow",
+      "us10y_4w",
       "yield_curve_4w"
     ],
     "factor_scores": {
-      "net_liq_wow": 0,
-      "net_liq_4w": 1,
-      "vix_wow": -1,
+      "net_liq_wow": -1,
+      "net_liq_4w": 0,
+      "vix_wow": 1,
       "vix_4w": 1,
-      "dxy_wow": -1,
+      "dxy_wow": 0,
       "dxy_4w": -1,
-      "us10y_wow": 1,
-      "us10y_4w": 1,
+      "us10y_wow": -1,
+      "us10y_4w": -1,
       "yield_curve_wow": 0,
       "yield_curve_4w": -1,
-      "vix_ratio_wow": 0
+      "vix_ratio_wow": 1
     }
   },
   "price_model": {
-    "direction": "BEARISH",
-    "probability": 0.5
+    "direction": "BULLISH",
+    "probability": 0.51
   },
   "vol_forecast": {
-    "weekly_vol_pct": 1.8,
-    "percentile": 27,
+    "weekly_vol_pct": 1.5,
+    "percentile": 17,
     "label": "LOW VOL"
   },
   "cot": {
@@ -60,22 +60,22 @@
   "macro_cluster": false,
   "macro_cluster_dir": null,
   "vix_term_structure": {
-    "vix_ratio": 0.838,
+    "vix_ratio": 0.845,
     "structure": "CONTANGO",
     "mood": "calm",
-    "vvix": 84.6,
-    "ratio_wow": 0.0,
-    "direction": "falling",
-    "bias": "bullish"
+    "vvix": 78.6,
+    "ratio_wow": 0.008,
+    "direction": "rising",
+    "bias": "bearish"
   },
   "key_levels": {
-    "4w_high": 27792.75,
-    "pw_high": 27436.5,
-    "pw_close": 27385.75,
-    "pw_mid": 26493.25,
-    "pw_low": 25550.0,
-    "4w_low": 24976.5,
-    "atr_5d": 583.31,
-    "atr_20d": 711.77
+    "4w_high": 28389.5,
+    "pw_high": 28389.5,
+    "pw_close": 28272.5,
+    "pw_mid": 27741.12,
+    "pw_low": 27092.75,
+    "4w_low": 25550.0,
+    "atr_5d": 422.0,
+    "atr_20d": 689.3
   }
 }
