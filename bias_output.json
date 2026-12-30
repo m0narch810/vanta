@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 20:33",
+    "generated_at": "2026-12-30 19:59",
     "week_start": "2027-01-01",
     "week_end": "2027-01-07",
     "instrument": "NQ / ES Futures"
@@ -41,8 +41,8 @@
     "probability": 0.51
   },
   "vol_forecast": {
-    "weekly_vol_pct": 1.5,
-    "percentile": 17,
+    "weekly_vol_pct": 1.4,
+    "percentile": 18,
     "label": "LOW VOL"
   },
   "cot": {
@@ -60,11 +60,11 @@
   "macro_cluster": false,
   "macro_cluster_dir": null,
   "vix_term_structure": {
-    "vix_ratio": 0.845,
+    "vix_ratio": 0.844,
     "structure": "CONTANGO",
     "mood": "calm",
-    "vvix": 78.6,
-    "ratio_wow": 0.008,
+    "vvix": 79.8,
+    "ratio_wow": 0.006,
     "direction": "rising",
     "bias": "bearish"
   },
@@ -75,7 +75,7 @@
     "pw_mid": 27741.12,
     "pw_low": 27092.75,
     "4w_low": 25550.0,
-    "atr_5d": 422.0,
-    "atr_20d": 689.3
+    "atr_5d": 360.75,
+    "atr_20d": 680.55
   }
 }
